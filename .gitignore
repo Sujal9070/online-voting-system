@@ -1,0 +1,16 @@
+target/
+.idea/
+.vscode/
+*.iml
+.env
+oracleJdk-27/
+target/
+.env
+.env.*
+*.log
+*.zip
+*.exe
+*.msi
+.vscode/
+.idea/
+application-local.properties
